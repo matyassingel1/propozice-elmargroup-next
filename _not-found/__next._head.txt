@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[50118,["/propozice-elmargroup-next/_next/static/chunks/0-vo3~0rrew6u.js"],"ViewportBoundary"]
+3:I[50118,["/propozice-elmargroup-next/_next/static/chunks/0-vo3~0rrew6u.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ELMAR group spol. s r.o. — Měření a regulace pro budovy a průmysl, od 1996"}],["$","meta","1",{"name":"description","content":"ELMAR group (IČO 64942651) — projekce, realizace a servis systémů měření a regulace (MaR) pro vytápění, chlazení, vzduchotechniku a řízení energií. Hlavní partner Honeywell, ISO 9001. Pobočky Prostějov a Brno. Reference: NH Hotel Olomouc, Nová Karolína, UMTM, Sportovní centrum Omega."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"b_fUrwDNcLPe2X7bD7SVt"}
